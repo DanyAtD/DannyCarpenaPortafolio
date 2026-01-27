@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="I help convert a vision and an idea into meaningful and useful products."
+    />
+    <meta
+      property="og:description"
+      content="I help convert a vision and an idea into meaningful and useful products."
+    />
+    <meta property="og:title" content="Danny Carpena | Software Engineer" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image:secure_url"
+      itemprop="image"
+      content="https://diegobrice.com/assets/danny.png"
+    />
+    <meta property="og:url" content="https://dannycarpena.com/" />
+    <meta
+      property="og:site_name"
+      content="Danny Carpena | Software Engineer"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="apple-touch-icon" href="./assets/logo.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="120x120"
+      href="./assets/logo-120x120.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/logo-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./assets/logo-16x16.png"
+    />
+    <link rel="shortcut icon" type="image/x-icon" href="./assets/favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="media.css" media="(max-width: 991px)" />
+    <script
+      src="https://kit.fontawesome.com/7b5fb2de65.js"
+      crossorigin="anonymous"
+      async
+    ></script>
+    <script src="./lang.js" defer></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Danny Carpena | Software Engineer</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="navbar__logo">
+          <p class="navbar__title">
+            <a href="#">DannyCarpena</a>
+          </p>
+        </div>
+        <div class="navbar__menu">
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul class="navbar__links">
+          <li class="navbar__link active" data-ref="home">
+            <a href="#home" data-i18n="nav_home"></a>
+          </li>
+          <li class="navbar__link" data-ref="about">
+            <a href="#about" data-i18n="nav_about"></a>
+          </li>
+          <li class="navbar__link" data-ref="services">
+            <a href="#services" data-i18n="nav_services"></a>
+          </li>
+          <li class="navbar__link" data-ref="portfolio">
+            <a href="#portfolio" data-i18n="nav_portfolio"></a>
+          </li>
+          <li class="navbar__link" data-ref="contact">
+            <a href="#contact" data-i18n="nav_contact"></a>
+          </li>
+          <div class="lang-switch">
+            <button data-lang-btn="es" class="lang-btn active">ES</button>
+            <button data-lang-btn="en" class="lang-btn">EN</button>
+          </div>
+        </ul>
+      </div>
+    </nav>
+    <section id="home" class="home">
+      <div class="home__background"></div>
+      <picture>
+        <source type="image/webp" srcset="./assets/danny.webp" />
+        <source type="image/jpeg" srcset="./assets/danny.png" />
+        <img
+          class="home__profile"
+          src="./assets/danny.png"
+          alt="picture profile"
+        />
+      </picture>
+      <div class="home__description">
+        <span class="home__title--primary" data-i18n="home_hello"></span>
+        <h1 class="home__title" data-i18n="home_name"></h1>
+        <span class="home__title--secondary" data-i18n="home_role"></span>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container">
+        <h2 class="section__title" data-i18n="about_title"></h2>
+        <div class="about__grid">
+          <div class="about__description">
+            <h3 data-i18n="about_who"></h3>
+            <h2 data-i18n="about_heading"></h2>
+            <p data-i18n="about_text"></p>
+            <a
+              class="button--cta"
+              href="./assets/CVDannyCarpenaAsto.pdf"
+              download="Danny Carpena CV"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fas fa-file-download"></i>
+              <span data-i18n="about_cv"></span>
+            </a>
+          </div>
+          <div class="about__skills">
+            <div class="skill__title">
+              <h3>My skills:</h3>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-html5"></i>
+              <div class="skill__name">HTML</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-css3-alt"></i>
+              <div class="skill__name">CSS</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-js"></i>
+              <div class="skill__name">JAVASCRIPT</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-sass"></i>
+              <div class="skill__name">SASS</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-bootstrap"></i>
+              <div class="skill__name">BOOTSTRAP</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-react"></i>
+              <div class="skill__name">REACT</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-git-alt"></i>
+              <div class="skill__name">GIT</div>
+            </div>
+            <div class="skill__item">
+              <i class="fab fa-node"></i>
+              <div class="skill__name">NODE</div>
+            </div>
+            <div class="skill__item">
+              <i class="fas fa-database"></i>
+              <div class="skill__name">MONGODB</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section__title" data-i18n="services_title"></h2>
+        <h3 class="section__subtitle" data-i18n="services_subtitle"></h3>
+
+        <div class="services__grid">
+          <div class="services__item">
+            <i class="fas fa-mobile-alt"></i>
+            <h3 data-i18n="service_responsive"></h3>
+            <p data-i18n="service_responsive_text"></p>
+          </div>
+
+          <div class="services__item">
+            <i class="fas fa-pencil-ruler"></i>
+            <h3 data-i18n="service_design"></h3>
+            <p data-i18n="service_design_text"></p>
+          </div>
+
+          <div class="services__item">
+            <i class="fas fa-code"></i>
+            <h3 data-i18n="service_development"></h3>
+            <p data-i18n="service_development_text"></p>
+          </div>
+
+          <div class="services__item">
+            <i class="fas fa-thumbs-up"></i>
+            <h3 data-i18n="service_social"></h3>
+            <p data-i18n="service_social_text"></p>
+          </div>
+
+          <div class="services__item">
+            <i class="fas fa-tachometer-alt"></i>
+            <h3 data-i18n="service_performance"></h3>
+            <p data-i18n="service_performance_text"></p>
+          </div>
+
+          <div class="services__item">
+            <i class="fas fa-crosshairs"></i>
+            <h3 data-i18n="service_seo"></h3>
+            <p data-i18n="service_seo_text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <h2 class="section__title" data-i18n="portfolio_title"></h2>
+        <h3 class="section__subtitle" data-i18n="portfolio_subtitle"></h3>
+        <div class="section__underline"></div>
+        <div class="portfolio__grid">
+          <div class="portfolio__item">
+            <picture>
+              <!-- <source type="image/webp" srcset="./assets/portfolio.webp" /> -->
+              <source type="image/jpeg" srcset="./projects/compu.png" />
+              <img class="portfolio__img" alt="portfolio item" />
+            </picture>
+            <div class="portfolio__description">
+              <h3 class="portfolio__description--title">CompuElectric</h3>
+              <p class="portfolio__description--text">
+                Material UI, Chart.js, Github , Js
+              </p>
+              <div class="buttons__container">
+                <a
+                  class="button"
+                  href="https://compuelectricventas.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-globe-americas"></i> Website
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio__item">
+            <picture>
+              <!-- <source type="image/webp" srcset="./assets/portfolio.webp" /> -->
+              <source type="image/jpeg" srcset="./projects/infotec.png" />
+              <img class="portfolio__img" alt="portfolio item" />
+            </picture>
+            <div class="portfolio__description">
+              <h3 class="portfolio__description--title">Infotec - Administrador</h3>
+              <p class="portfolio__description--text">
+                Prestashop, Css, Adobe Photoshop, Adobe Illustrator
+              </p>
+              <div class="buttons__container">
+                <a
+                  class="button"
+                  href="https://www.infotec.com.pe/?utm_term=&hsa_grp=&hsa_ad=&hsa_tgt=&hsa_kw=&hsa_mt=&gad_campaignid=22632048440"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-globe-americas"></i> Website
+                </a>               
+              </div>
+            </div>
+          </div>
+          <div class="portfolio__item">
+            <picture>
+              <!-- <source type="image/webp" srcset="./assets/portfolio.webp" /> -->
+              <source type="image/jpeg" srcset="./projects/pi.png" />
+              <img class="portfolio__img" alt="portfolio item" />
+            </picture>
+            <div class="portfolio__description">
+              <h3 class="portfolio__description--title">Pichara - Desarrollador Web</h3>
+              <p class="portfolio__description--text">
+                Shopify, Liquid, Css, Javascript
+              </p>
+              <div class="buttons__container">
+                <a
+                  class="button"
+                  href="https://www.pichara.pe/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-globe-americas"></i> Website
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio__item">
+            <picture>
+              <!-- <source type="image/webp" srcset="./assets/portfolio.webp" /> -->
+              <source type="image/jpeg" srcset="./projects/ama.png" />
+              <img class="portfolio__img" alt="portfolio item" />
+            </picture>
+            <div class="portfolio__description">
+              <h3 class="portfolio__description--title">Amarelly - Diseñador Web</h3>
+              <p class="portfolio__description--text">Website: PHP, Adobe Photoshop, Shopify, WordPress</p>
+              <div class="buttons__container">
+                <a
+                  class="button"
+                  href="https://amarelly.pe/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-globe-americas"></i> Website
+                </a>
+               </div>
+            </div>
+          </div><br>
+          <div class="portfolio__item">
+            <picture>
+              <!-- <source type="image/webp" srcset="./assets/portfolio.webp" /> -->
+              <source type="image/jpeg" srcset="./projects/serco.png" />
+              <img class="portfolio__img" alt="portfolio item" />
+            </picture>
+            <div class="portfolio__description">
+              <h3 class="portfolio__description--title">Sercoplus - Diseñador Web</h3>
+              <p class="portfolio__description--text">
+                Prestashop, Css, Adobe Photoshop, Adobe Illustrator
+              </p>
+              <div class="buttons__container">
+                <a
+                  class="button"
+                  href="https://sercoplus.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-globe-americas"></i> Website
+                </a>
+               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="stats" class="stats">
+      <div class="container stats__grid">
+        <div class="stats__item">
+          <div class="stats__number-container">
+            <span>+</span><h2 class="counter" data-target="21">0</h2>
+          </div>
+          <p data-i18n="stats_projects">PROYECTOS TERMINADOS</p>
+        </div>
+        <div class="stats__item">
+          <div class="stats__number-container">
+            <span>+</span><h2 class="counter" data-target="15">0</h2>
+          </div>
+          <p data-i18n="stats_clients">CLIENTES SATISFECHOS</p>
+        </div>
+        <div class="stats__item">
+          <div class="stats__number-container">
+            <span>+</span><h2 class="counter" data-target="34">0</h2>
+          </div>
+          <p data-i18n="stats_courses">CURSOS EN LÍNEA</p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="container">
+        <h2 class="section__title" data-i18n="contact_title"></h2>
+        <h3 class="section__subtitle" data-i18n="contact_subtitle"></h3>
+        <div class="contact__grid">
+          <a href="tel:+51-940951300">
+            <div class="contact__item">
+              <i class="fas fa-phone-alt"></i>
+              <p data-i18n="contact_phone"></p>
+            </div>
+          </a>
+          <a
+            href="mailto:danny_carpena@hotmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact__item">
+              <i class="fas fa-paper-plane"></i>
+              <p data-i18n="contact_mail"></p>
+            </div>
+          </a>
+          <a
+            href="https://wa.me/51940951300?text=Hi%20Danny,%20I%20would%20like%20to%20talk%20about%20a%20project"
+            class="whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact__item">
+              <i class="fab fa-whatsapp"></i>
+              <p data-i18n="contact_text"></p>
+            </div>
+          </a>
+          <a
+            href="https://github.com/DanyAtD"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact__item">
+              <i class="fab fa-github"></i>
+              <p data-i18n="contact_follow"></p>
+            </div>
+          </a>
+          <a
+            href="https://www.facebook.com/SwtCofy/?locale=es_LA"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact__item">
+              <i class="fab fa-facebook"></i>
+              <p data-i18n="contact_follow"></p>
+            </div>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/danny-frank-carpena-asto-757662181/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact__item">
+              <i class="fab fa-linkedin-in"></i>
+              <p data-i18n="contact_follow"></p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <p>
+          Copyright © <span data-i18n="footer_text"></span>. <a href="#">@DannyCarpena</a> <br />
+          All Rights Reserved
+        </p>
+      </div>
+    </footer>
+    <script async src="./index.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
